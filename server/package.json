@@ -9,7 +9,7 @@
     "login": "wrangler login"
   },
   "devDependencies": {
-    "wrangler": "^4.162.0"
+    "wrangler": "^4.169.0"
   },
   "cloudflare": {
     "bindings": {
